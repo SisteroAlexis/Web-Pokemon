@@ -1,0 +1,12 @@
+C:\Users\alexi\OneDrive\Desktop\C#2\ejemploPoke-final\ejemplos-ado-net-main\ejemplos-ado-net-main\dominio\bin\Debug\dominio.dll
+C:\Users\alexi\OneDrive\Desktop\C#2\ejemploPoke-final\ejemplos-ado-net-main\ejemplos-ado-net-main\dominio\bin\Debug\dominio.pdb
+C:\Users\alexi\OneDrive\Desktop\C#2\ejemploPoke-final\ejemplos-ado-net-main\ejemplos-ado-net-main\dominio\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\alexi\OneDrive\Desktop\C#2\ejemploPoke-final\ejemplos-ado-net-main\ejemplos-ado-net-main\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\alexi\OneDrive\Desktop\C#2\ejemploPoke-final\ejemplos-ado-net-main\ejemplos-ado-net-main\dominio\obj\Debug\dominio.dll
+C:\Users\alexi\OneDrive\Desktop\C#2\ejemploPoke-final\ejemplos-ado-net-main\ejemplos-ado-net-main\dominio\obj\Debug\dominio.pdb
+C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\dominio\bin\Debug\dominio.dll
+C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\dominio\bin\Debug\dominio.pdb
+C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.dll
+C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.pdb

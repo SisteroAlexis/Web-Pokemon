@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|c:\\users\\alexi\\onedrive\\desktop\\nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\formulariopokemon.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\formulariopokemon.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\listap.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\listap.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\cartaspoke.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\cartaspoke.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormularioPokemon.aspx",
+              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\FormularioPokemon.aspx",
+              "RelativeDocumentMoniker": "pokedex-web\\FormularioPokemon.aspx",
+              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\FormularioPokemon.aspx",
+              "RelativeToolTip": "pokedex-web\\FormularioPokemon.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-11T12:13:57.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListaP.aspx",
+              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\ListaP.aspx",
+              "RelativeDocumentMoniker": "pokedex-web\\ListaP.aspx",
+              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\ListaP.aspx",
+              "RelativeToolTip": "pokedex-web\\ListaP.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-31T12:19:02.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartasPoke.aspx",
+              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\CartasPoke.aspx",
+              "RelativeDocumentMoniker": "pokedex-web\\CartasPoke.aspx",
+              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\CartasPoke.aspx",
+              "RelativeToolTip": "pokedex-web\\CartasPoke.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-04T12:36:16.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Default.aspx",
+              "RelativeDocumentMoniker": "pokedex-web\\Default.aspx",
+              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Default.aspx",
+              "RelativeToolTip": "pokedex-web\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-31T11:47:37.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master",
+              "RelativeDocumentMoniker": "pokedex-web\\Site.Master",
+              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Nivel3\\unidad5\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master",
+              "RelativeToolTip": "pokedex-web\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-31T11:45:01.158Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

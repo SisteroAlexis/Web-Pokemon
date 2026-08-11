@@ -1,0 +1,67 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="pokedex_web.Site" %>
+
+
+<!DOCTYPE html>
+
+<%--Agrego el lenguaje y los meta de caracteres--%>
+<html lang="es-ar">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+       <title>Practica Pokemon</title>
+
+    <%--Archivos locales de Bootstrap y estilos propios CSS --%>
+    <link href="~/CSS/bootstrap.min.css" rel="stylesheet" type="text/css" runat="server" />
+    <%--<link href="~/CSS/EstiloA.css" rel="stylesheet" type="text/css" runat="server" />--%>
+    
+
+    <%--Archivos locales de Bootstrap y estilos propios JS --%>
+    <script src="~/JS/bootstrap.bundle.min.js"></script>
+
+
+      <%-- ContentPlaceHolder del HEAD por si una pagina hija necesita un CSS unico (nunca lo use por ahora) --%>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body style="background-color:aqua">
+    <%--Aca va el form y es general para todas las demas paginas. esto significa que no se va a tener que usar mas--%>
+    <form id="form1" runat="server">
+         <%--aca va el nav--%>
+              <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
+          <div class="container">
+              <a class="navbar-brand" runat="server" href="~/">Menu</a>
+              <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Alternar navegación" aria-controls="navbarSupportedContent"
+                  aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                  <ul class="navbar-nav flex-grow-1">
+                      <li class="nav-item"><a class="nav-link" runat="server" href="~/Default.aspx">Inicio</a></li>
+                      <li class="nav-item"><a class="nav-link" runat="server" href="~/ListaP.aspx">Lista de Pokemons</a></li>
+                      <li class="nav-item"><a class="nav-link" runat="server" href="~/CartasPoke.aspx">Pokedex</a></li>
+                  </ul>
+              </div>
+          </div>
+      </nav>
+         <%-- ----termina el nav---- --%>
+
+       <%-- Aca va cada paguina web en particular. es contenida en un div con la class conteiner--%>
+        <div class="container-fluid">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <%--Footer--%>
+        <div class="container-fluid  border-top mt-5"
+            style="background-color: aquamarine">
+            <footer class="py-4 text-center">
+                <p class="text-muted mb-0">
+                    © 2026 - Hecho con ❤️ por Alexis
+                </p>
+            </footer>
+        </div>
+    </form>
+</body>
+</html>
+

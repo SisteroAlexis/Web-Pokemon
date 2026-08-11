@@ -1,0 +1,29 @@
+﻿.bodyy {
+    font: font-family Arial, Helvetica, sans-serif;
+    font-size: 15.5px;
+    font-style: italic;
+    line-height: 1.5; /*Estacios entre lineas*/
+    background-color: aquamarine;
+}
+
+.caja {
+    padding: 20px;
+    border: 1px solid black;
+    margin: 5px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: space-between; /* horizontal */
+    align-items: center;
+    gap: 10px;
+}
+
+.titulo {
+    text-align: center;
+    text-decoration: underline;
+}
+
+.subtitulo {
+    text-transform: capitalize;
+}
