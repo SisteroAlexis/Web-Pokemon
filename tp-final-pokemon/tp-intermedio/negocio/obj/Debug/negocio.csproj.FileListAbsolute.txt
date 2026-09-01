@@ -16,3 +16,12 @@ C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\ne
 C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.csproj.Up2Date
 C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.dll
 C:\Users\alexi\OneDrive\Desktop\Nivel3\unidad5\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.pdb
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\bin\Debug\negocio.dll
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\bin\Debug\negocio.pdb
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\bin\Debug\dominio.dll
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\bin\Debug\dominio.pdb
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.csproj.AssemblyReference.cache
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.csproj.CoreCompileInputs.cache
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.csproj.Up2Date
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.dll
+C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\negocio\obj\Debug\negocio.pdb

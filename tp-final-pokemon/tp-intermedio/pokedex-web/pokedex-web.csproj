@@ -85,7 +85,9 @@
     <Content Include="CSS\bootstrap.rtl.css" />
     <Content Include="CSS\bootstrap.rtl.min.css" />
     <Content Include="CSS\EstiloA.css" />
+    <Content Include="DDLEnlazados.aspx" />
     <Content Include="Default.aspx" />
+    <Content Include="EjemplosDeDropDownList.aspx" />
     <Content Include="FormularioPokemon.aspx" />
     <Content Include="Global.asax" />
     <Content Include="JS\bootstrap.bundle.js" />
@@ -94,6 +96,7 @@
     <Content Include="JS\bootstrap.esm.min.js" />
     <Content Include="JS\bootstrap.js" />
     <Content Include="JS\bootstrap.min.js" />
+    <Content Include="JS\JSFormulario.js" />
     <Content Include="ListaP.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
@@ -105,12 +108,26 @@
     <Compile Include="CartasPoke.aspx.designer.cs">
       <DependentUpon>CartasPoke.aspx</DependentUpon>
     </Compile>
+    <Compile Include="DDLEnlazados.aspx.cs">
+      <DependentUpon>DDLEnlazados.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DDLEnlazados.aspx.designer.cs">
+      <DependentUpon>DDLEnlazados.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Default.aspx.cs">
       <DependentUpon>Default.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Default.aspx.designer.cs">
       <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EjemplosDeDropDownList.aspx.cs">
+      <DependentUpon>EjemplosDeDropDownList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EjemplosDeDropDownList.aspx.designer.cs">
+      <DependentUpon>EjemplosDeDropDownList.aspx</DependentUpon>
     </Compile>
     <Compile Include="FormularioPokemon.aspx.cs">
       <DependentUpon>FormularioPokemon.aspx</DependentUpon>
