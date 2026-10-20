@@ -42,7 +42,18 @@
 
                     <div class="col-lg-7">
 
+                        <!-- Id -->
+                        <div class="mb-3">
+                            <label for="txtId" class="form-label fw-semibold">
+                                Id
+                            </label>
 
+                            <asp:TextBox
+                                ID="txtId"
+                                CssClass="form-control form-control-lg"
+                                runat="server">
+                            </asp:TextBox>
+                        </div>
 
                         <!-- Numero -->
                         <div class="mb-3">
@@ -62,7 +73,7 @@
                         <!-- Nombre -->
                         <div class="mb-3">
                             <label for="txtNombre.ClientID" class="form-label fw-semibold">
-                                Número
+                                Nombre
                                 <span class="campo-obligatorio">*</span>
                             </label>
 
@@ -130,7 +141,8 @@
                             <asp:TextBox
                                 ID="txtImagen"
                                 CssClass="form-control"
-                                runat="server">
+                                runat="server"
+                                OnTextChanged="txtImagen_TextChanged">
                             </asp:TextBox>
 
                             <div class="form-text">
@@ -146,14 +158,47 @@
                                 ID="aceptar"
                                 runat="server"
                                 CssClass="btn btn-pokemon btn-lg px-4"
-                                Text="✓ Guardar Pokémon" />
+                                Text="✓ Guardar Pokémon"
+                                OnClick="aceptar_Click" />
 
                             <a
                                 href="ListaP.aspx"
                                 class="btn btn-outline-secondary btn-lg px-4">Cancelar
                             </a>
 
+                            <asp:Button ID="Vista_previa" runat="server" Text="Vista previa" CssClass="btn btn-pokemon btn-lg px-4"
+                                OnClick="Vista_previa_Click" />
                         </div>
+
+                        <br />
+                        <%--Espacio para los botones de abajo --%>
+                       
+                        <div class="d-flex flex-wrap gap-2">
+                             <%--btn Inactivar--%>
+                            <asp:Button
+                                ID="btnInactivar"
+                                runat="server"
+                                CssClass="btn  btn-lg px-4 btn-warning"
+                                Text="Inactivar"
+                                OnClick="btnInactivar_Click" />
+
+                            <%if (btnInactivar.Text == "Reactivar")
+                                { %>
+                            <%--btn Eliminar de BD--%>
+                            <asp:Button
+                                ID="btnEliminar"
+                                runat="server"
+                                CssClass="btn  btn-lg px-4 btn-warning"
+                                Text="Eliminar"
+                                OnClick="btnEliminar_Click" />
+                            <%} %>
+                        </div>
+
+                       
+                        <div class="d-flex flex-wrap gap-2">
+                        </div>
+
+
 
                     </div>
 
@@ -169,25 +214,27 @@
 
                             <div class="pokemon-image-container">
 
-                                <img
-                                    id="imgPreview"
-                                    src=""
-                                    alt="Vista previa del Pokémon"
-                                    class="pokemon-preview-image d-none" />
+
+
 
                                 <div id="previewPlaceholder" class="preview-placeholder">
 
-                                    <div class="preview-icon">
-                                        ?
-                                    </div>
+                                    <%--Imagen invisible--%>
+                                    <asp:Image ID="imgPre" ImageUrl="Imagen" runat="server"
+                                        Sccclass="pokemon-preview-image d-none"
+                                        Visible="false" />
 
-                                    <p class="mb-1 fw-semibold">
-                                        Sin imagen
-                                    </p>
-
-                                    <small>La imagen aparecerá acá
-                                    </small>
-
+                                    <%--panel visible--%>
+                                    <asp:Panel ID="panel" runat="server" Visible="true">
+                                        <div class="preview-icon">
+                                            ?
+                                        </div>
+                                        <p class="mb-1 fw-semibold">
+                                            Sin imagen
+                                        </p>
+                                        <small>La imagen aparecerá acá
+                                        </small>
+                                    </asp:Panel>
                                 </div>
 
                             </div>
@@ -196,13 +243,14 @@
 
                                 <span class="badge bg-secondary">Pokémon
                                 </span>
-
-                                <h4 id="previewNombre" class="mt-3 mb-1">Nuevo Pokémon
-                                </h4>
-
-                                <p id="previewNumero" class="text-muted mb-0">
-                                    Número: ___
-                                </p>
+                                <br />
+                                <asp:Label ID="lblPreNombre" class="mt-3 mb-1" runat="server" Text="Label">
+                                    Nuevo Pokémon
+                                </asp:Label>
+                                <br />
+                                <asp:Label ID="lblPreNumero" class="text-muted mb-0" runat="server" Text="Label">
+                                     Número: ___
+                                </asp:Label>
 
                             </div>
 
@@ -220,6 +268,6 @@
         </div>
 
     </main>
- 
+
 
 </asp:Content>

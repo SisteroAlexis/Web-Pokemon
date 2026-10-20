@@ -4,9 +4,15 @@
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
 
-    <div class="row text-center">
-        <h4 class="display-5">DrowDownList Enlazados</h4>
-    </div>
+    <header class="p-5 mb-5 bg-dark text-white rounded-4 shadow-lg border border-secondary">
+        <div class="">
+            <h1 class=""></h1>
+            <p class="">
+
+            </p>
+        </div>
+    </header>
+
     <br />
     <br />
     <div class="row">

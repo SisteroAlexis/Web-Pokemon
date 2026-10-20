@@ -29,9 +29,10 @@ namespace pokedex_web
 
 
                     //creo la lista de pokemon y la guardo en seccion
-                    List<Pokemon>listapokemons = NegociosPokemon.listar(); // esto lista de una manera especial llamando a la bd para ahorrar codigo
+                    List<Pokemon>listapokemons =  NegociosPokemon.listarConSP(); // esto lista de una manera especial llamando a la bd para ahorrar codigo
                     Session["listapokemons"] = listapokemons;
 
+                    ddltipos_SelectedIndexChanged(sender, e);
                 }
             }
             catch (Exception ex)
@@ -44,8 +45,9 @@ namespace pokedex_web
         protected void ddltipos_SelectedIndexChanged(object sender, EventArgs e)
         {
             int id = int.Parse(ddltipos.SelectedItem.Value); //seleccionamos el id guardado ♥
-            List<Pokemon> nombresPokemons = new List<Pokemon>();  
             ddlpokemons.DataSource = ((List<Pokemon>)Session["listapokemons"]).FindAll(x => x.Tipo.Id == id);
+            ddlpokemons.DataTextField = "Nombre"; // Le decimos que muestre el nombre del Pokémon al usuario
+            ddlpokemons.DataValueField = "Id";    // Le decimos que guarde el ID del Pokémon por detrás
             ddlpokemons.DataBind();
 
         }
