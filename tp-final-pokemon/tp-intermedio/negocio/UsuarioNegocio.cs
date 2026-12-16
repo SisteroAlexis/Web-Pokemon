@@ -9,10 +9,10 @@ namespace negocio
 {
     public class UsuarioNegocio
     {
-         
-        public bool Loguear (Usuario usuario)
+
+        public bool Loguear(Usuario usuario)
         {
-            AccesoDatos datos = new AccesoDatos ();
+            AccesoDatos datos = new AccesoDatos();
             try
             {
                 datos.setearConsulta("Select TipoUser from USUARIOS where usuario = @user and pass = @pass");
@@ -23,7 +23,7 @@ namespace negocio
                 //class de dominio
                 while (datos.Lector.Read())
                 {
-                   // usuario.Id = (int)datos.Lector["Id"];
+                    // usuario.Id = (int)datos.Lector["Id"];
                     usuario.TipoUsuario = (int)(datos.Lector["TipoUser"]) == 2 ? TipoUsuario.ADMIN : TipoUsuario.NORMAL;
                     return true;
                 }
@@ -36,8 +36,8 @@ namespace negocio
             }
             finally { datos.cerrarConexion(); }
 
-            
-            
+
+
         }
     }
 }

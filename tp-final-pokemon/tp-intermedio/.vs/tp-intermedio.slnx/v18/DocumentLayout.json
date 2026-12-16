@@ -1,21 +1,29 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\",
+  "WorkspaceRootPath": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|c:\\users\\alexi\\onedrive\\desktop\\repositorio git\\web-pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\listap.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\listap.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|c:\\users\\admlocal\\desktop\\repositorio git\\web-pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\practicalog.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\practicalog.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{974D539C-098C-4E52-89FB-7B433F91DC0C}|negocio\\negocio.csproj|c:\\users\\alexi\\onedrive\\desktop\\repositorio git\\web-pokemon\\tp-final-pokemon\\tp-intermedio\\negocio\\seguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{974D539C-098C-4E52-89FB-7B433F91DC0C}|negocio\\negocio.csproj|solutionrelative:negocio\\seguridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|c:\\users\\admlocal\\desktop\\repositorio git\\web-pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\practicalog.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\practicalog.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|c:\\users\\alexi\\onedrive\\desktop\\repositorio git\\web-pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|c:\\users\\admlocal\\desktop\\repositorio git\\web-pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\formulariopokemon.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\formulariopokemon.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
       "RelativeMoniker": "D:0:0:{970A1936-2186-4B9B-9486-7930117F4663}|pokedex-web\\pokedex-web.csproj|solutionrelative:pokedex-web\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
     }
   ],
@@ -26,72 +34,92 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Site.Master",
-              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master",
+              "DocumentMoniker": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master",
               "RelativeDocumentMoniker": "pokedex-web\\Site.Master",
-              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master",
+              "ToolTip": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master",
               "RelativeToolTip": "pokedex-web\\Site.Master",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2026-07-31T11:45:01.158Z",
               "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Site.Master.cs",
-              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master.cs",
-              "RelativeDocumentMoniker": "pokedex-web\\Site.Master.cs",
-              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\Site.Master.cs",
-              "RelativeToolTip": "pokedex-web\\Site.Master.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAACCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-19T11:09:12.289Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Seguridad.cs",
-              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\negocio\\Seguridad.cs",
-              "RelativeDocumentMoniker": "negocio\\Seguridad.cs",
-              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\negocio\\Seguridad.cs",
-              "RelativeToolTip": "negocio\\Seguridad.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAAB8AAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-19T11:42:29.736Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ListaP.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\ListaP.aspx.cs",
-              "RelativeDocumentMoniker": "pokedex-web\\ListaP.aspx.cs",
-              "ToolTip": "C:\\Users\\alexi\\OneDrive\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\ListaP.aspx.cs",
-              "RelativeToolTip": "pokedex-web\\ListaP.aspx.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAMwB0AAAA7AAAAAAAAAA==",
+              "Title": "PracticaLog.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\PracticaLog.aspx.cs",
+              "RelativeDocumentMoniker": "pokedex-web\\PracticaLog.aspx.cs",
+              "ToolTip": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\PracticaLog.aspx.cs",
+              "RelativeToolTip": "pokedex-web\\PracticaLog.aspx.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-19T12:09:36.859Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-14T15:28:37.957Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PracticaLog.aspx",
+              "DocumentMoniker": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\PracticaLog.aspx",
+              "RelativeDocumentMoniker": "pokedex-web\\PracticaLog.aspx",
+              "ToolTip": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\PracticaLog.aspx",
+              "RelativeToolTip": "pokedex-web\\PracticaLog.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T15:27:15.565Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormularioPokemon.aspx",
+              "DocumentMoniker": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\FormularioPokemon.aspx",
+              "RelativeDocumentMoniker": "pokedex-web\\FormularioPokemon.aspx",
+              "ToolTip": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\FormularioPokemon.aspx",
+              "RelativeToolTip": "pokedex-web\\FormularioPokemon.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T11:49:20.203Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MiPerfil.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\MiPerfil.aspx.cs",
+              "RelativeDocumentMoniker": "pokedex-web\\MiPerfil.aspx.cs",
+              "ToolTip": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\MiPerfil.aspx.cs",
+              "RelativeToolTip": "pokedex-web\\MiPerfil.aspx.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAtwPIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T22:56:14.681Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MiPerfil.aspx",
+              "DocumentMoniker": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\MiPerfil.aspx",
+              "RelativeDocumentMoniker": "pokedex-web\\MiPerfil.aspx",
+              "ToolTip": "C:\\Users\\Admlocal\\Desktop\\Repositorio git\\Web-Pokemon\\tp-final-pokemon\\tp-intermedio\\pokedex-web\\MiPerfil.aspx",
+              "RelativeToolTip": "pokedex-web\\MiPerfil.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-13T22:55:57.199Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }

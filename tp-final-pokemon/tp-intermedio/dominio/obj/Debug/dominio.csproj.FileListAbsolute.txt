@@ -16,3 +16,15 @@ C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-
 C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
 C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.dll
 C:\Users\alexi\OneDrive\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.pdb
+C:\Users\Admlocal\Desktop\Recuperado\Cursos\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\bin\Debug\dominio.dll
+C:\Users\Admlocal\Desktop\Recuperado\Cursos\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\bin\Debug\dominio.pdb
+C:\Users\Admlocal\Desktop\Recuperado\Cursos\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\Admlocal\Desktop\Recuperado\Cursos\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\Admlocal\Desktop\Recuperado\Cursos\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.dll
+C:\Users\Admlocal\Desktop\Recuperado\Cursos\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.pdb
+C:\Users\Admlocal\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\bin\Debug\dominio.dll
+C:\Users\Admlocal\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\bin\Debug\dominio.pdb
+C:\Users\Admlocal\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\Admlocal\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\Admlocal\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.dll
+C:\Users\Admlocal\Desktop\Repositorio git\Web-Pokemon\tp-final-pokemon\tp-intermedio\dominio\obj\Debug\dominio.pdb

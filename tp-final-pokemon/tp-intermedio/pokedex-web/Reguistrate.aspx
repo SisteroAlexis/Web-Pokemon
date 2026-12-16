@@ -29,6 +29,12 @@
                             <label class="form-label fw-semibold text-secondary">Contraseña</label>
                             <asp:TextBox ID="txtPass" TextMode="Password" placeholder="••••••••" runat="server" CssClass="form-control form-control-lg fs-6"></asp:TextBox>
                         </div>
+
+                        <%-- lbl de contraseña incorrecta --%>
+                        <div class="mb-3">
+                            <asp:Label ID="lblIncorrecta" Visible="false" CssClass="alert alert-danger" runat="server" Text="Label"></asp:Label>
+                        </div>
+                
                         <!-- Campo RepetirContraseña -->
                         <div class="mb-4">
                             <label class="form-label fw-semibold text-secondary">Repetir contraseña</label>

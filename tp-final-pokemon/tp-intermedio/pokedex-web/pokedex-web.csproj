@@ -94,6 +94,13 @@
     <Content Include="FormularioPokemon.aspx" />
     <Content Include="Global.asax" />
     <Content Include="Imagen.aspx" />
+    <Content Include="Imagenes\Captura de pantalla 2026-12-13 194022.png" />
+    <Content Include="Imagenes\perfil-1-06daadcc742345908516206a40232b4b.jpg" />
+    <Content Include="Imagenes\perfil-1-e52a2cf5b68f4a44b2a0d2a975e133a4.jpeg" />
+    <Content Include="Imagenes\perfil-1-fc6903be42074309b5f8a3d3fdb0695c.jpg" />
+    <Content Include="Imagenes\perfil-1.jpg" />
+    <Content Include="Imagenes\perfil-2-03e665a872c1469e892b82282a144259.png" />
+    <Content Include="Imagenes\perfil-2.jpg" />
     <Content Include="JS\bootstrap.bundle.js" />
     <Content Include="JS\bootstrap.bundle.min.js" />
     <Content Include="JS\bootstrap.esm.js" />
@@ -242,6 +249,7 @@
     <Compile Include="UpdatePanel.aspx.designer.cs">
       <DependentUpon>UpdatePanel.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Validacion.cs" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="CSS\bootstrap-grid.css.map" />
@@ -266,6 +274,7 @@
     <Content Include="JS\bootstrap.esm.min.js.map" />
     <Content Include="JS\bootstrap.js.map" />
     <Content Include="JS\bootstrap.min.js.map" />
+    <Content Include="Imagenes\perfil-1" />
     <None Include="packages.config" />
     <Content Include="Site.Master" />
     <None Include="Web.Debug.config">
@@ -285,6 +294,7 @@
       <Name>negocio</Name>
     </ProjectReference>
   </ItemGroup>
+  <ItemGroup />
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>

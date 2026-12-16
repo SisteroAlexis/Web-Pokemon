@@ -114,5 +114,63 @@ namespace negocio
             }
         }
 
+        public trainee ObtenerPorId(int id)
+        {
+            AccesoDatos datos = new AccesoDatos();
+            try
+            {
+                datos.setearConsulta("SELECT id, email, nombre, apellido, fechaNacimiento, admin, imagenPerfil FROM USERS WHERE id = @id");
+                datos.setearParametro("@id", id);
+                datos.ejecutarLectura();
+
+                if (!datos.Lector.Read())
+                    return null;
+
+                return new trainee
+                {
+                    Id = Convert.ToInt32(datos.Lector["id"]),
+                    Email = datos.Lector["email"] == DBNull.Value ? null : Convert.ToString(datos.Lector["email"]),
+                    Nombre = datos.Lector["nombre"] == DBNull.Value ? null : Convert.ToString(datos.Lector["nombre"]),
+                    Apellido = datos.Lector["apellido"] == DBNull.Value ? null : Convert.ToString(datos.Lector["apellido"]),
+                    FechaNacimiento = datos.Lector["fechaNacimiento"] == DBNull.Value
+                        ? (DateTime?)null
+                        : Convert.ToDateTime(datos.Lector["fechaNacimiento"]),
+                    Admin = datos.Lector["admin"] != DBNull.Value && Convert.ToBoolean(datos.Lector["admin"]),
+                    ImagenPerfil = datos.Lector["imagenPerfil"] == DBNull.Value ? null : Convert.ToString(datos.Lector["imagenPerfil"])
+                };
+            }
+            finally
+            {
+                datos.cerrarConexion();
+            }
+        }
+
+        public void modificar(trainee usuario)
+        {
+            AccesoDatos datos = new AccesoDatos();
+            try
+            {
+                datos.setearConsulta("update USERS set nombre = @nombre, apellido = @apellido, fechaNacimiento = @fechaNacimiento, ImagenPerfil = @ImagenPerfil where id = @id");
+                datos.setearParametro("@nombre", usuario.Nombre);
+                datos.setearParametro("@apellido", usuario.Apellido);
+                datos.setearParametro("@fechaNacimiento", usuario.FechaNacimiento.HasValue
+                    ? (object)usuario.FechaNacimiento.Value
+                    : DBNull.Value);
+                datos.setearParametro("@ImagenPerfil", usuario.ImagenPerfil != null ? (object)usuario.ImagenPerfil : DBNull.Value);
+                datos.setearParametro("@id", usuario.Id);
+                datos.ejecutarAccion();
+            }
+            catch (Exception)
+            {
+
+                throw;
+            }
+            finally
+            {
+                datos.cerrarConexion();
+            }
+
+
+        }
     }
 }

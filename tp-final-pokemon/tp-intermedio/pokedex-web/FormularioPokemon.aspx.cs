@@ -12,7 +12,13 @@ namespace pokedex_web
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-       
+            //Verificacion si sos admin. Si no lo sos no podes estar aca
+
+            if (!(Seguridad.EsAdmin(Session["Trainee"])))
+            {
+                Session.Add("Error", "Se requiere permisos de administrador para accceder a esta  página");
+                Response.Redirect("Error.aspx");
+            }
 
             //Verifico si estoy modificando un pokemon y cargo sus datos.
             txtId.Enabled = false;
@@ -80,6 +86,7 @@ namespace pokedex_web
         {
             try
             {
+              
                 imgPre.ImageUrl = txtImagen.Text;
                 imgPre.Visible = true;
                 panel.Visible = false;

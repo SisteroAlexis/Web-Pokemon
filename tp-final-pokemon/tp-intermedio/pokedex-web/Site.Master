@@ -25,20 +25,19 @@
     <%-- ContentPlaceHolder del HEAD por si una pagina hija necesita un CSS o js unico (es molesto de usar y se usa poco)--%>
 
     <asp:ContentPlaceHolder ID="head" runat="server">
-
     </asp:ContentPlaceHolder>
 
 </head>
 <body style="background-color: aqua">
     <%--Aca va el form y es general para todas las demas paginas. esto significa que no se va a tener que usar mas--%>
-    <form id="form1" runat="server">
+    <form id="form1" runat="server" enctype="multipart/form-data">
         <%--aca va el nav--%>
         <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
             <div class="container">
 
                 <!-- Marca / Inicio con tamaño destacado y un toque visual -->
                 <a class="navbar-brand fs-2 fw-bold text-warning" runat="server" href="~/">⚡ Inicio
-        </a>
+                </a>
 
                 <!-- Botón Hamburguesa para dispositivos móviles -->
                 <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Alternar navegación" aria-controls="navbarSupportedContent"
@@ -60,6 +59,9 @@
 
                     <!-- Menú Derecho: Acciones de Sesión (Logeate / Registrate) -->
                     <!-- ms-auto empuja este bloque completamente a la derecha -->
+
+                    <%if (!(negocio.Seguridad.SesionActiva(Session["trainee"])))
+                        {  %>
                     <ul class="navbar-nav ms-auto gap-2 align-items-center">
                         <li class="nav-item">
                             <a class="btn btn-outline-light btn-sm px-3 fs-6 fw-semibold" runat="server" href="~/PracticaLog.aspx">Logeate</a>
@@ -72,7 +74,28 @@
                                 style="display: flex; justify-content: center; align-items: center; background-color: #424242; border-radius: 400px; height: 90px; width: 100px" />
                         </li>
                     </ul>
+                    <% }
+                        else
+                        { %>
 
+                    <%--   Si ya estas logeado te muestro el boton de salir y tu imagen de perfil --%>
+                    
+
+                    <ul class="navbar-nav ms-auto gap-2 align-items-center">
+                        <li class="nav-item">
+                            <asp:Button ID="btnSalir"  OnClick="btnSalir_Click" runat="server" Text="Salir" CssClass="btn btn-warning btn-sm px-3 fs-6 fw-semibold text-dark" />
+                        <li class="nav-item">
+
+                           <%-- Imagen anterior que no era dinamica--%>
+                           <%-- <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/010.png" alt="Imagen de perfil"
+                                style="display: flex; justify-content: center; align-items: center; background-color: #424242; border-radius: 400px; height: 90px; width: 100px" />--%>
+
+                            <asp:Image ID="imgPerfil" runat="server"
+                                Style="display: flex; justify-content: center; align-items: center; background-color: #424242; border-radius: 400px; height: 90px; width: 100px" />
+                        </li>
+                    </ul>
+
+                    <% } %>
                 </div>
             </div>
         </nav>

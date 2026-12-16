@@ -68,6 +68,12 @@
                                 TextMode="Number"
                                 runat="server">
                             </asp:TextBox>
+<%--                            <asp:RangeValidator ErrorMessage="Fuera de rango..." ControlToValidate="txtNumero" runat="server"
+                                CssClass="alert" Style=" color: red;"
+                                Type="Double" MinimumValue="1" MaximumValue="256" />
+                            <asp:RegularExpressionValidator ErrorMessage="Solo numeros" ControlToValidate="txtNumero" runat="server"
+                                CssClass="alert" Style=" color: red;"
+                                type="Double" MinimumValue="0" MaximumValue="256" ValidationExpression="^[0-9]+$"/>--%>
                         </div>
 
                         <!-- Nombre -->
@@ -99,6 +105,8 @@
                                 Rows="5"
                                 runat="server">
                             </asp:TextBox>
+                            <asp:RangeValidator ErrorMessage="Texto muy largo" ControlToValidate="txtDescipcion" runat="server"
+                               MinimumValue="1" MaximumValue="50" />
                         </div>
 
 
@@ -172,9 +180,9 @@
 
                         <br />
                         <%--Espacio para los botones de abajo --%>
-                       
+
                         <div class="d-flex flex-wrap gap-2">
-                             <%--btn Inactivar--%>
+                            <%--btn Inactivar--%>
                             <asp:Button
                                 ID="btnInactivar"
                                 runat="server"
@@ -194,7 +202,7 @@
                             <%} %>
                         </div>
 
-                       
+
                         <div class="d-flex flex-wrap gap-2">
                         </div>
 

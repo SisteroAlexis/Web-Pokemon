@@ -64,8 +64,8 @@
                                 <p class="card-text"><%#Eval("Descripcion") %></p>
                                 <hr />
                                 <a href="ListaP.aspx?id=<%#Eval("Id") %>">detalles</a>
-                                <asp:Button CssClass="btn btn-primary text-center" Text="ejemplo" runat="server" id="btnEjemplo" 
-                                    CommandArgument='<%#Eval("Id")%>' CommandName="PokemonId" OnClick="btnEjemplo_Click" />
+                          <%--      <asp:Button CssClass="btn btn-primary text-center" Text="ejemplo" runat="server" id="btnEjemplo" 
+                                    CommandArgument='<%#Eval("Id")%>' CommandName="PokemonId" OnClick="btnEjemplo_Click" />--%>
                             </div>
                         </div>
                     </div>

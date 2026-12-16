@@ -16,7 +16,7 @@ CREATE TABLE [dbo].[USERS](
 	[apellido] [varchar](50) NULL,
 	[fechaNacimiento] [smalldatetime] NULL,
 	[admin] [bit] NULL,
-	[imagenPerfil] [varchar](70) NULL,
+	[imagenPerfil] [nvarchar](2048) NULL,
  CONSTRAINT [PK_USERS] PRIMARY KEY CLUSTERED 
 (
 	[id] ASC
